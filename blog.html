@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University Website Design</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="sub-header">
+      <nav>
+        <a href="index.html"><img src="images/logo.png" alt="" /></a>
+
+        <div class="nav-links" id="navlinks">
+          <!-- Close Icon -->
+          <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+
+          <ul>
+              <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <!-- Menu Icon -->
+        <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+      </nav>
+
+      <h1>Our Certifications & Online Program For 2025</h1>
+    </section>
+
+
+    <!-- blog page content -->
+
+    <section class="blog-content">
+        <div class="row">
+            <div class="blog-left">
+                <img src="images/certificate.jpg" alt="">
+                <h2>Our Certifications & Online Program For 2025</h2>
+                <p>Our university believes in providing quality education and creating opportunities for students to grow academically and professionally. We focus on practical learning, skill development, innovation, and overall personality development. Through expert guidance, modern facilities, and various academic programs, we prepare students to face real-world challenges and build a successful future.</p> <br>
+                <p>Our university is dedicated to shaping bright futures through quality education, innovative teaching methods, and a student-focused learning environment. We encourage creativity, teamwork, and critical thinking while providing students with the knowledge and skills needed to succeed in their careers. Our mission is to inspire young minds and create future leaders.</p> <br>
+                <p>Education is the foundation of a successful future. Our university provides students with excellent learning opportunities, experienced teachers, and a positive environment. We believe in empowering students through knowledge, practical experience, and continuous learning. Our goal is to develop confident, skilled, and responsible individuals who can make a positive difference in society.</p> <br>
+                <p>Our university is a center of excellence where students are encouraged to explore their potential and achieve their goals. We provide a wide range of educational programs, modern learning resources, and opportunities for personal growth. With a strong focus on innovation, discipline, and professional development, we aim to create a better future for every student.</p>
+
+
+                <div class="comment-box">
+                    <h3>Leave a Comment</h3>
+                    <form class="comment-form">
+                        <input type="text" placeholder="Enter Name">
+                         <input type="email" placeholder="Enter Email">
+                          <textarea rows="5" placeholder="Your Comment"></textarea>
+                          <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+                    </form>
+                </div>
+
+
+
+
+
+            </div>
+            <div class="blog-right">
+                <h3>Post Categories</h3>
+                <div>
+                    <span>Bussiness Analysis</span>
+                    <span>21</span>
+                </div>
+                <div>
+                    <span>Data Science</span>
+                    <span>28</span>
+                </div>
+                <div>
+                    <span>Machine Learning</span>
+                    <span>11</span>
+                </div>
+                <div>
+                    <span>Computer Science</span>
+                    <span>44</span>
+                </div>
+                <div>
+                    <span>Commerce</span>
+                    <span>30</span>
+                </div>
+                <div>
+                    <span>AutoCAD</span>
+                    <span>42</span>
+                </div>
+                <div>
+                    <span>CIVIL Branch</span>
+                    <span>21</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+   
+   
+    
+
+    <!-- section for the footer -->
+    <section class="footer">
+      <h4>About Us</h4>
+      <p>
+        Our university is committed to providing quality education, modern
+        facilities, and excellent learning opportunities. <br />
+        We aim to inspire students, develop their skills, and prepare them for a
+        successful future.
+      </p>
+      <div class="icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-linkedin"></i>
+      </div>
+      <p>Made with <i class="fa-solid fa-heart"></i> by Ruchi Patel</p>
+    </section>
+
+    <!-- this is  the script section -->
+    <script>
+      var navLinks = document.getElementById("navlinks");
+
+      function showMenu() {
+        navLinks.style.right = "0";
+      }
+      function hideMenu() {
+        navLinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University Website Design</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="sub-header">
+      <nav>
+        <a href="index.html"><img src="images/logo.png" alt="" /></a>
+
+        <div class="nav-links" id="navlinks">
+          <!-- Close Icon -->
+          <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+
+          <ul>
+          <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <!-- Menu Icon -->
+        <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+      </nav>
+
+      <h1>Our Courses</h1>
+    </section>
+
+    <!-- courses section -->
+
+      <section class="course">
+        <h1>Courses We Offer</h1>
+        <p> We offer a wide range of courses designed to help students build their skills and achieve their career goals.</p>
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>Our Intermediate courses build strong knowledge and skills to prepare students for a bright future.</p>
+            </div>
+             <div class="course-col">
+                <h3>Degree</h3>
+                <p>Our Degree courses provide quality education and practical knowledge to help students achieve their academic and career goals.</p>
+            </div>
+             <div class="course-col">
+                <h3>Post Graduation</h3>
+               <p>Our Post Graduation courses offer advanced knowledge and skills to support students in achieving their career goals.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- facility section -->
+  
+
+
+       <section class="facility">
+        <h1>Our facilities</h1>
+        <p>Our facilities provide a comfortable learning environment with modern classrooms, libraries, and advanced technology for students.</p>
+        <div class="row">
+            <div class="facility-col">
+                <img src="images/library.png" alt="">
+                <h3>World Class Library</h3>
+                <p>Our library offers a peaceful environment with a wide collection of books and resources to support student learning.</p>
+            </div>
+            <div class="facility-col">
+                <img src="images/basketball.png" alt="">
+                <h3>Large Play Ground</h3>
+                <p>Our playground provides excellent sports facilities where students can play, stay active, and enjoy outdoor activities.</p>
+            </div>
+            <div class="facility-col">
+                <img src="images/cafeteria.png" alt="">
+                <h3>Tasty and Healthy Food</h3>
+                <p>Our cafeteria offers delicious food, refreshing drinks, and a comfortable space for students to relax and enjoy.</p>
+            </div>
+        </div>
+     </section>
+   
+    
+
+    <!-- section for the footer -->
+    <section class="footer">
+      <h4>About Us</h4>
+      <p>
+        Our university is committed to providing quality education, modern
+        facilities, and excellent learning opportunities. <br />
+        We aim to inspire students, develop their skills, and prepare them for a
+        successful future.
+      </p>
+      <div class="icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-linkedin"></i>
+      </div>
+      <p>Made with <i class="fa-solid fa-heart"></i> by Ruchi Patel</p>
+    </section>
+
+    <!-- this is  the script section -->
+    <script>
+      var navLinks = document.getElementById("navlinks");
+
+      function showMenu() {
+        navLinks.style.right = "0";
+      }
+      function hideMenu() {
+        navLinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>
