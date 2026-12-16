@@ -499,4 +499,237 @@ padding-top: 100px;
     
 }
 
+/* styling for the button form
+/* Registration Page Styling */
 
+
+/* ============================= */
+/* REGISTRATION PAGE */
+/* ============================= */
+
+/* Navbar adjustment */
+
+.registration-page .header {
+    min-height: auto;
+    background-image: none;
+    background-color: #17233f;
+}
+
+.registration-page .header nav {
+    padding: 18px 6%;
+}
+
+/* Main registration section */
+
+.sign-form {
+    width: 100%;
+    min-height: 85vh;
+    background: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 5%;
+    box-sizing: border-box;
+}
+
+/* Heading */
+
+.signup-title {
+    color: #222;
+    font-size: 32px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Main card */
+
+.sign-form .content {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+}
+
+/* Image section */
+
+.sign-form .signup-image {
+    width: 50%;
+}
+
+.sign-form .signup-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Form section */
+
+.sign-form .data {
+    width: 50%;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.sign-form .data > p:first-child {
+    color: #777;
+    font-size: 14px;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+/* Input fields */
+
+.sign-form .data form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sign-form .data input {
+    width: 100%;
+    padding: 13px 15px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+    background: #fafafa;
+}
+
+.sign-form .data input:focus {
+    border-color: #f44336;
+    background: #fff;
+}
+
+/* Existing button styling remains unchanged */
+
+.sign-form .data button {
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+/* Registration message */
+
+#registrationMessage {
+    margin-top: 12px;
+    font-size: 14px;
+    padding: 0;
+}
+
+/* Sign in link */
+
+.signin-text {
+    margin-top: 20px;
+    color: #777;
+    font-size: 14px;
+    padding: 0;
+}
+
+.signin-text a {
+    color: #f44336;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.signin-text a:hover {
+    text-decoration: underline;
+}
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+@media(max-width: 700px) {
+
+    .sign-form {
+        padding: 35px 5%;
+    }
+
+    .signup-title {
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+
+    .sign-form .content {
+        flex-direction: column;
+    }
+
+    .sign-form .signup-image {
+        width: 100%;
+        height: 220px;
+    }
+
+    .sign-form .data {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+}
+
+/* welcome styling */
+
+/* Welcome Page */
+
+.welcome-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
+                url("images/background.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.welcome-content {
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.welcome-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.welcome-content p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.welcome-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.welcome-buttons a {
+    text-decoration: none;
+    color: white;
+    padding: 12px 30px;
+    border: 1px solid #f44336;
+    background: #f44336;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.welcome-buttons a:hover {
+    background: transparent;
+}
+
+@media(max-width: 600px) {
+    .welcome-content h1 {
+        font-size: 28px;
+    }
+
+    .welcome-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}

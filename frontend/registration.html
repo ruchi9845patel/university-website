@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="registration-page">
+
+    <!-- Navbar -->
+    <section class="header">
+        <nav>
+            <a href="index.html">
+                <img src="images/logo.png" alt="University Logo">
+            </a>
+        </nav>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="sign-form">
+
+        <h1 class="signup-title">Student Sign Up</h1>
+
+        <div class="content">
+
+            <!-- Left Image -->
+            <div class="signup-image">
+                <img src="images/background.jpg" alt="University Students">
+            </div>
+
+            <!-- Right Form -->
+            <div class="data">
+
+                <p>Hey! Enter your details to create your account.</p>
+
+                <form id="registrationForm">
+
+                    <input type="text"
+                        name="name"
+                        placeholder="Enter your Name"
+                        required>
+
+                    <input type="email"
+                        name="email"
+                        placeholder="Enter your Email"
+                        required>
+
+                    <input type="tel"
+                        name="phone"
+                        placeholder="Enter your Phone"
+                        required>
+
+                    <input type="password"
+                        name="password"
+                        placeholder="Create Password"
+                        required>
+
+                    <input type="password"
+                        name="confirmPassword"
+                        placeholder="Confirm Password"
+                        required>
+
+                    <button type="submit" class="hero-btn red-btn">
+                        Sign up
+                    </button>
+
+                </form>
+
+                <p id="registrationMessage"></p>
+
+                <p class="signin-text">
+                    Already have an account?
+                    <a href="login.html">Sign in</a>
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer">
+
+        <h4>About Us</h4>
+
+        <p>
+            Our university is committed to providing quality education,
+            modern facilities, and excellent learning opportunities.
+            <br>
+            We aim to inspire students, develop their skills,
+            and prepare them for a successful future.
+        </p>
+
+        <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </div>
+
+        <p>
+            Made with <i class="fa-solid fa-heart"></i> by Ruchi Patel
+        </p>
+
+    </section>
+
+    <!-- Registration Script -->
+    <script src="registration.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="registration-page">
+
+    <!-- Navbar -->
+    <section class="header">
+        <nav>
+            <a href="index.html">
+                <img src="images/logo.png" alt="University Logo">
+            </a>
+        </nav>
+    </section>
+
+    <!-- Login Section -->
+    <section class="sign-form">
+
+        <h1 class="signup-title">Student Sign In</h1>
+
+        <div class="content">
+
+            <div class="signup-image">
+                <img src="images/background.jpg" alt="University Students">
+            </div>
+
+            <div class="data">
+
+                <p>Welcome back! Enter your login details.</p>
+
+                <form id="loginForm">
+
+                    <input type="email"
+                    name="email"
+                    placeholder="Enter your Email"
+                    required>
+
+                    <input type="password"
+                    name="password"
+                    placeholder="Enter your Password"
+                    required>
+
+                    <button type="submit" class="hero-btn red-btn">
+                        Sign In
+                    </button>
+
+                </form>
+
+                <p id="loginMessage"></p>
+
+                <p class="signin-text">
+                    Don't have an account?
+                    <a href="registration.html">Sign up</a>
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="login.js"></script>
+
+</body>
+</html>
