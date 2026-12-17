@@ -8,7 +8,7 @@ commentForm.addEventListener("submit",async(e)=>{
     const email=document.querySelector('input[name="email"]').value;
     const comment=document.querySelector('textarea[name="comment"]').value;
     try {
-        const response=await fetch("http://localhost:5000/api/comment", {
+        const response = await fetch("https://university-website-qg04.onrender.com/api/comment", {
             method:"POST",
             headers:{
                 "Content-Type":"application/json"

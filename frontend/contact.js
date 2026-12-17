@@ -8,7 +8,7 @@ contactFrom.addEventListener("submit",async (e)=>{
     const message=document.querySelector('textarea[name="message"]').value;
     const subject=document.querySelector('input[name="subject"]').value;
     try {
-        const response=await fetch("http://localhost:5000/api/contact", {
+       const response = await fetch("https://university-website-qg04.onrender.com/api/contact", {
             method:"POST",
             headers:{
                 "Content-Type":"application/json"

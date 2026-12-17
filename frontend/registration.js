@@ -11,7 +11,7 @@ registrationForm.addEventListener("submit", async (e) => {
     const confirmPassword = registrationForm.querySelector('input[name="confirmPassword"]').value;
 
     try {
-        const response = await fetch("http://localhost:5000/api/auth/register", {
+const response = await fetch("https://university-website-qg04.onrender.com/api/auth/register", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
